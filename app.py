@@ -9,11 +9,10 @@ import os
 app = FastAPI()
 
 origins = [
-    "http://localhost:5500",   # 
-    "http://127.0.0.1:5500",
+    "http://localhost:5500",
     "http://localhost",
-    "http://127.0.0.1",
-    "https://capy-ai-api.onrender.com" 
+    "http://127.0.0.1:5500",
+   ## "https://capy-ai-api.onrender.com"
 ]
 
 app.add_middleware(
@@ -23,7 +22,6 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 
 llm = OllamaLLM(
     model="mistral",
