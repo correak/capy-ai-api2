@@ -24,7 +24,7 @@ app.add_middleware(
 )
 
 llm = OllamaLLM(
-    model="mistral",
+    model="llama3.2:1b",
     temperature=0.5
 )
 
